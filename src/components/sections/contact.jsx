@@ -11,7 +11,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contacto" className="py-12">
+    <section id="contacto" className="scroll-mt-20 py-12">
       <h2 className="mb-6 text-3xl font-serif">Contacto</h2>
       <form onSubmit={handleSubmit} className="flex max-w-lg flex-col gap-4">
         <input name="nombre" value={form.nombre} onChange={handleChange} placeholder="Nombre" required className="rounded border border-line bg-white/10 p-2 text-ink placeholder:text-muted" />

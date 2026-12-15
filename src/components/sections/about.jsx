@@ -1,7 +1,7 @@
 // src/components/sections/About.jsx
 export default function About() {
   return (
-    <section id="sobre-mi" className="py-12">
+    <section id="sobre-mi" className="scroll-mt-20 py-12">
       <h2 className="mb-6 text-3xl font-serif">Sobre mí</h2>
       <p>
         Lo que me llevó a estudiar sistemas fue la curiosidad por cómo funcionan las cosas y cómo se pueden hacer funcionar. Con el tiempo descubrí que lo que más me atrae es el proceso completo: entender bien qué necesita el usuario, documentarlo con casos de uso e historias de usuario, y después convertirlo en una API o una interfaz que se pueda mantener.
