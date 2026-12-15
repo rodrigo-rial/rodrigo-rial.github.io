@@ -7,7 +7,7 @@ export default function Projects() {
   const [selected, setSelected] = useState(null)
 
   return (
-    <section id="proyectos" className="scroll-mt-20 py-12">
+    <section id="proyectos" className="scroll-mt-20 border-t border-line py-12">
       <h2 className="mb-6 text-3xl font-serif">Proyectos</h2>
       <div className="grid gap-6 md:grid-cols-2">
         {projects.map((p) => (
