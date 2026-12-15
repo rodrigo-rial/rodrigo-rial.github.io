@@ -39,7 +39,7 @@ export default function App() {
         aria-hidden={!showBackToTop}
         tabIndex={showBackToTop ? 0 : -1}
         title="Volver arriba"
-        className={`fixed right-6 bottom-6 z-50 inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/15 bg-[#145D84]/60 text-white shadow-xl backdrop-blur-xl transition-all duration-300 ease-out motion-reduce:transition-none hover:scale-105 hover:bg-[#0B5479]/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
+        className={`fixed right-6 bottom-6 z-50 inline-flex h-12 w-12 cursor-pointer items-center justify-center rounded-full border border-white/15 bg-[#145D84]/60 text-white shadow-xl backdrop-blur-xl transition-all duration-300 ease-out motion-reduce:transition-none hover:scale-105 hover:bg-[#0B5479]/80 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent ${
           showBackToTop
             ? 'translate-y-0 opacity-100'
             : 'pointer-events-none translate-y-3 opacity-0'

@@ -43,11 +43,22 @@ export default function Header() {
             </div>
           </div>
 
-          <p className="mt-5 border-t border-white/15 pt-3 text-xs text-muted sm:text-sm">
-            Ingeniería en Sistemas de Información · UTN ·
-            <br />
-            Habilitación para Analista Desarrollador Universitario en Sistemas
-          </p>
+          <div className="mt-5 flex flex-col gap-4 border-t border-white/15 pt-4 sm:flex-row sm:items-end sm:justify-between">
+            <p className="text-xs text-muted sm:text-sm">
+              Ingeniería en Sistemas de Información · UTN ·
+              <br />
+              Habilitación para Analista Desarrollador Universitario en Sistemas
+            </p>
+            <div className="mr-3 flex w-36 shrink-0 justify-center self-end sm:w-44">
+              <a
+                href={profile.cvUrl}
+                download
+                className="inline-flex cursor-pointer whitespace-nowrap rounded-lg bg-[#073B60] px-4 py-2.5 text-sm font-medium text-white transition hover:bg-[#0B5479] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              >
+                Descargar CV
+              </a>
+            </div>
+          </div>
         </div>
       </header>
     </>

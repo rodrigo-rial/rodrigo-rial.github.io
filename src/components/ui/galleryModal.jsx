@@ -18,6 +18,9 @@ export default function GalleryModal({ gallery, onClose }) {
     <dialog
       ref={dialogRef}
       onClose={onClose}
+      onClick={(event) => {
+        if (event.target === event.currentTarget) dialogRef.current.close()
+      }}
       className="fixed top-1/2 left-1/2 m-0 max-h-[90vh] w-[min(95vw,72rem)] -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-lg border border-line bg-[#0A2A4D] p-0 text-ink shadow-xl backdrop:bg-black/70"
     >
       <div className="p-4">

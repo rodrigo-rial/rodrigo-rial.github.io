@@ -1,4 +1,3 @@
-// src/components/ui/ProjectCard.jsx
 import ImageGallery from './imageGallery.jsx'
 
 export default function ProjectCard({ project, onOpen, onGalleryOpen }) {
@@ -11,13 +10,23 @@ export default function ProjectCard({ project, onOpen, onGalleryOpen }) {
       />
       <h3 className="mt-4 text-xl font-semibold">{project.name}</h3>
       <p className="mt-1 text-muted">{project.summary}</p>
-      <button
-        type="button"
-        onClick={onOpen}
-        className="mt-4 rounded-md bg-[#0B5479] px-4 py-2 text-sm text-white hover:bg-[#073B60]"
-      >
-        Ver más
-      </button>
+      <div className="mt-4 flex items-center justify-between">
+        <button
+          type="button"
+          onClick={onOpen}
+          className="cursor-pointer rounded-md bg-[#0B5479] px-4 py-2 text-sm text-white hover:bg-[#073B60]"
+        >
+          Ver más
+        </button>
+        <a
+          href={project.repo}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-sm underline"
+        >
+          Ver código
+        </a>
+      </div>
     </article>
   )
 }
