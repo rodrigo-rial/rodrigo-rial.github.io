@@ -1,16 +1,28 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
-export default function ImageGallery({ images, alt }) {
+export default function ImageGallery({ images, alt, onImageClick, initialIndex = 0, expanded = false }) {
   const trackRef = useRef(null)
-  const [index, setIndex] = useState(0)
+  const [index, setIndex] = useState(initialIndex)
+
+  useEffect(() => {
+    const track = trackRef.current
+    if (!track || initialIndex === 0) return
+
+    const frame = requestAnimationFrame(() => {
+      track.scrollTo({ left: initialIndex * track.clientWidth })
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [initialIndex])
 
   const handleScroll = () => {
     const track = trackRef.current
+    if (!track) return
     setIndex(Math.round(track.scrollLeft / track.clientWidth))
   }
 
   const goTo = (i) => {
     const track = trackRef.current
+    if (!track) return
     track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' })
   }
 
@@ -24,15 +36,33 @@ export default function ImageGallery({ images, alt }) {
         onScroll={handleScroll}
         className="flex snap-x snap-mandatory overflow-x-auto rounded [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
-        {images.map((src, i) => (
-          <img
-            key={src}
-            src={src}
-            alt={`${alt} (${i + 1} de ${images.length})`}
-            loading="lazy"
-            className="aspect-video w-full flex-none snap-center object-cover"
-          />
-        ))}
+        {images.map((src, i) => {
+          const image = (
+            <img
+              key={src}
+              src={src}
+              alt={`${alt} (${i + 1} de ${images.length})`}
+              loading="lazy"
+              className={expanded
+                ? 'max-h-[75vh] w-full flex-none snap-center object-contain'
+                : 'aspect-video w-full flex-none snap-center object-cover'}
+            />
+          )
+
+          return onImageClick ? (
+            <button
+              key={src}
+              type="button"
+              onClick={() => onImageClick(i)}
+              aria-label={`Ampliar ${alt}, imagen ${i + 1}`}
+              className="w-full flex-none snap-center cursor-pointer border-0 bg-transparent p-0"
+            >
+              {image}
+            </button>
+          ) : (
+            image
+          )
+        })}
       </div>
 
       {images.length > 1 && (

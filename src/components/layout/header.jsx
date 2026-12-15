@@ -7,13 +7,9 @@ export default function Header() {
     <>
       <div id="top" className="sticky top-0 z-50 border-b border-white/10 bg-[#071A3D]/80 shadow-lg backdrop-blur-xl">
         <div className="mx-auto flex max-w-4xl items-center justify-between px-6 py-3">
-          <a
-            href="#sobre-mi"
-            aria-label="Rodrigo Rial, inicio"
-            className="inline-flex font-serif text-2xl font-light italic tracking-widest text-white transition-transform hover:scale-105"
-          >
+          <span className="inline-flex font-serif text-2xl font-light italic tracking-widest text-white">
             RR
-          </a>
+          </span>
           <Nav />
         </div>
       </div>

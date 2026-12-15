@@ -18,7 +18,7 @@ export default function ProjectModal({ project, onClose }) {
     <dialog
       ref={dialogRef}
       onClose={onClose}
-      className="w-[min(90vw,40rem)] rounded-lg border border-line bg-[#0A2A4D] p-0 text-ink shadow-xl backdrop:bg-black/50"
+      className="fixed top-1/2 left-1/2 m-0 max-h-[90vh] w-[min(90vw,40rem)] -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-lg border border-line bg-[#0A2A4D] p-0 text-ink shadow-xl backdrop:bg-black/50"
     >
       <div className="p-6">
         <div className="flex items-start justify-between">

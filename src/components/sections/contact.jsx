@@ -13,6 +13,7 @@ export default function Contact() {
   return (
     <section id="contacto" className="scroll-mt-20 border-t border-line py-12">
       <h2 className="mb-6 text-3xl font-serif">Contacto</h2>
+      <h3 className="mb-6 text 3xl font-serif">¿Querés saber más de mi o tenés alguna consulta?</h3>
       <form onSubmit={handleSubmit} className="flex max-w-lg flex-col gap-4">
         <input name="nombre" value={form.nombre} onChange={handleChange} placeholder="Nombre" required className="rounded border border-line bg-white/10 p-2 text-ink placeholder:text-muted" />
         <input type="email" name="email" value={form.email} onChange={handleChange} placeholder="Correo electrónico" required className="rounded border border-line bg-white/10 p-2 text-ink placeholder:text-muted" />

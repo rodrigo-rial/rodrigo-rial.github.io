@@ -37,17 +37,23 @@ export default function Skills() {
                 key={group.name}
                 className="rounded-2xl border border-line bg-[#145D84]/25 p-5 shadow-md backdrop-blur-sm"
               >
-                <h3 className="mb-4 text-lg font-medium">{group.name}</h3>
+                <h3 className="mb-4 text-center text-lg font-medium">{group.name}</h3>
                 <ul className="grid grid-cols-2 gap-3">
-                  {group.items.map((item) => (
-                    <li
-                      key={item}
-                      className="flex min-h-28 flex-col items-center justify-center gap-3 rounded-xl border border-line bg-[#145D84]/30 p-4 text-center shadow-md backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:border-accent/50 hover:bg-[#145D84]/50"
-                    >
-                      <Icon name={icons[item]} size={32} className="text-accent" />
-                      <span className="text-sm text-white">{item}</span>
-                    </li>
-                  ))}
+                  {group.items.map((item, index) => {
+                    const isLastOrphan = group.items.length % 2 === 1 && index === group.items.length - 1
+
+                    return (
+                      <li
+                        key={item}
+                        className={`flex min-h-28 flex-col items-center justify-center gap-3 rounded-xl border border-line bg-[#145D84]/30 p-4 text-center shadow-md backdrop-blur-sm transition-all duration-200 hover:scale-105 hover:border-accent/50 hover:bg-[#145D84]/50 ${
+                          isLastOrphan ? 'col-span-2 w-[calc(50%_-_0.375rem)] justify-self-center' : ''
+                        }`}
+                      >
+                        <Icon name={icons[item]} size={32} className="text-accent" />
+                        <span className="text-sm text-white">{item}</span>
+                      </li>
+                    )
+                  })}
                 </ul>
               </div>
             )
@@ -58,7 +64,7 @@ export default function Skills() {
               key={group.name}
               className="rounded-2xl border border-accent/30 bg-[#145D84]/40 p-6 shadow-lg backdrop-blur-md md:col-span-2 xl:col-span-3"
             >
-              <h3 className="mb-4 text-xl font-medium">{group.name}</h3>
+              <h3 className="mb-4 text-center text-xl font-medium">{group.name}</h3>
               <ul className="grid gap-x-6 gap-y-3 text-muted sm:grid-cols-2 lg:grid-cols-3">
                 {group.items.map((item) => (
                   <li key={item} className="flex items-start gap-2">
