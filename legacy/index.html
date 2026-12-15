@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Rodrigo Rial: análisis funcional y desarrollo de software.">
+    <title>Rodrigo Rial | Análisis funcional y desarrollo de software</title>
+</head>
+<body>
+    <header>
+        <h1>Rodrigo Rial</h1>
+        <p>Análisis Funcional | Desarrollo de software</p>
+        <p>
+            Me interesa entender cómo funcionan las cosas y cómo hacer que funcionen. Estudio Ingeniería en Sistemas de Información y trabajo en todo el recorrido: relevo requerimientos, modelo el problema y lo construyo con Python, Django y React. Busco mi primera experiencia donde pueda aprender en equipo y crecer junto a un proyecto real.
+        </p>
+
+        <img src="assets/img/perfil.webp" alt="foto perfil">
+
+        <a href="https://github.com/rodrigo-rial" target="_blank" rel="noopener noreferrer" aria-label="Github" title="Ir a Github">
+            <svg width="28" height="28">
+                <use href="./assets/sprite.svg#github"/>
+            </svg>
+        </a>
+
+        <a href="https://www.linkedin.com/in/rodry-rial/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="Ir a LinkedIn">
+            <svg width="28" height="28">
+                <use href="./assets/sprite.svg#linkedin"/>
+            </svg>
+        </a>
+        
+        <a href="cv/Rodrigo_Rial_CV.pdf" download target="_blank" rel="noopener noreferrer" aria-label="CV-Rodrigo-Rial" title="Descargar CV">
+            <svg width="28" height="28">
+                <use href="./assets/sprite.svg#cv"/>
+            </svg>
+        </a>
+
+        <nav>
+            <ul>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Mi stack</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre-mi">
+            <h2 >Sobre mí</h2>
+            <p>
+                Lo que me llevó a estudiar sistemas fue la curiosidad por cómo funcionan las cosas y cómo se pueden hacer funcionar. Con el tiempo descubrí que lo que más me atrae es el proceso completo: entender bien qué necesita el usuario, documentarlo con casos de uso e historias de usuario, y después convertirlo en una API o una interfaz que se pueda mantener.
+                
+                En los proyectos académicos en equipo suelo ser quien ordena el trabajo y da la dirección para que todos estemos alineados. También me gusta estar al día con la tecnología: sigo las noticias del sector y me interesa cómo las innovaciones cambian las cosas de forma distinta según el lugar del mundo.
+                
+                Hoy busco mi primera experiencia profesional, donde pueda aprender de equipos reales y aportar desde el análisis y el desarrollo.
+            </p>
+            <p>
+                Ingeniería en Sistemas de Información · UTN · Cursando 3.° año · Habilitación para Analista Desarrollador Universitario en Sistemas
+            </p>
+        </section>
+
+        <section id="habilidades">
+            <h2 >Habilidades</h2>
+
+            <div>
+                <h3>Análisis Funcional & Metodologías</h3>
+                <ul>
+                    <li>Relevamiento de requerimientos</li>
+                    <li>Análisis funcional</li>
+                    <li>UML: casos de uso, clases y secuencia</li>
+                    <li>Diagramas de procesos BPMN</li>
+                    <li>Documentación técnica e informes</li>
+                    <li>Enterprise Architect</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Frontend</h3>
+                <ul>
+                    <li>React</li>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Tailwind CSS</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Backend</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Django REST Framework</li>
+                    <li>PostgreSQL/SQL</li>
+                    <li>REST APIs</li>
+                </ul>                
+            </div>
+
+            <div>
+                <h3>DevOps</h3>
+                <ul>
+                    <li>Git/GitHub</li>
+                    <li>Docker</li>
+                    <li>Bash</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section id="proyectos">
+            <h2 >Proyectos</h2>
+            <article>
+                <h3>Mi Técnico</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Django REST</li>
+                    <li>React</li>
+                    <li>PostgreSQL</li>
+                    <li>Docker</li>
+                </ul>
+                <p>Plataforma web que conecta clientes con técnicos verificados. Desarrollé el módulo de solicitudes, propuestas y trabajos, con API REST, permisos por rol y frontend en React.</p>
+            </article>
+
+            <article>
+                <h3>MediBot</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Telegram API</li>
+                    <li>AWS</li>
+                    <li>Groq LLM</li>
+                </ul>
+                <p>Bot de asistencia en emergencias médicas con Telegram Bot API y LLM, con geolocalización para encontrar desfibriladores (DEA) cercanos mediante servicios cloud en AWS</p>
+            </article>
+        </section>
+
+        <section id="contacto">
+            <h2 >Contacto</h2>
+            <p>¿Querés saber más de mi o tenés alguna consulta?</p>
+
+            <form class="form-contacto">
+                <div class="campo-form">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="campo-form">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="campo-form">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+                </div>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© Rodrigo Rial 2026</p>
+    </footer>
+    
+</body>
+</html>

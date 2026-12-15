@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #071A3D;
+  --color-ink: #F7FBFF;
+  --color-muted: #D3E5F4;
+  --color-line: #FFFFFF33;
+  --color-accent: #72DDF7;
+  --font-serif: "Newsreader", Georgia, serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+}
+
+body {
+  @apply text-ink font-sans antialiased;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 85% 12%, rgba(32, 166, 205, 0.18), transparent 34%),
+    linear-gradient(135deg, #071A3D 0%, #064B74 56%, #087596 100%);
+  background-attachment: fixed;
+}

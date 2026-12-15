@@ -1,0 +1,20 @@
+import { useState } from 'react'
+import { projects } from '../../data/projects.js'
+import ProjectCard from '../ui/projectCard.jsx'
+import ProjectModal from '../ui/projectModal.jsx'
+
+export default function Projects() {
+  const [selected, setSelected] = useState(null)
+
+  return (
+    <section id="proyectos" className="py-12">
+      <h2 className="mb-6 text-3xl font-serif">Proyectos</h2>
+      <div className="grid gap-6 md:grid-cols-2">
+        {projects.map((p) => (
+          <ProjectCard key={p.id} project={p} onOpen={() => setSelected(p)} />
+        ))}
+      </div>
+      <ProjectModal project={selected} onClose={() => setSelected(null)} />
+    </section>
+  )
+}
