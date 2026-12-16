@@ -23,7 +23,12 @@ export default function Contact() {
         </h3>
         <p className="mt-5 text-sm text-muted">Escribime:</p>
         <div className="mt-2 flex flex-wrap items-center gap-3">
-          <span className="break-all text-base font-medium text-white">{email}</span>
+          <a
+            href={`mailto:${email}`}
+            className="break-all text-base font-medium text-white underline decoration-white/40 underline-offset-4 transition hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            {email}
+          </a>
           <button
             type="button"
             onClick={copyEmail}
