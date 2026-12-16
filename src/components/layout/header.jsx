@@ -27,9 +27,6 @@ export default function Header() {
                 <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="Ir a LinkedIn" className="inline-flex transition-transform hover:scale-105 hover:text-accent">
                   <Icon name="linkedin" />
                 </a>
-                <a href={profile.cvUrl} download aria-label="Descargar CV" title="Descargar CV" className="inline-flex transition-transform hover:scale-105 hover:text-accent">
-                  <Icon name="cv" />
-                </a>
               </div>
             </div>
 
@@ -37,7 +34,7 @@ export default function Header() {
               <div aria-hidden="true" className="absolute inset-1 rounded-full bg-[#72DDF7]/45 blur-xl" />
               <img
                 src="/assets/img/perfil.webp"
-                alt={`Foto de ${profile.name}`}
+                alt="Foto de Rodrigo Rial"
                 className="relative z-10 h-full w-full rounded-full object-cover ring-1 ring-white/40"
               />
             </div>

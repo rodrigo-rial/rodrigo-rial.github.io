@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
    <!-- LinkedIn Icon -->
   <symbol id="linkedin" viewBox="0 0 256 256">
-     <rect width="256" height="256" rx="28" fill="#0A66C2"/>
-    <circle cx="56.955" cy="57.261" r="22.008" fill="#ffffff"/>
-    <path d="M218.123 218.127h-37.931v-59.403c0-14.165-.253-32.4-19.728-32.4-19.756 0-22.779 15.434-22.779 31.369v60.43h-37.93V95.967h36.413v16.694h.51a39.907 39.907 0 0 1 35.928-19.733c38.445 0 45.533 25.288 45.533 58.186l-.016 67.013ZM75.921 218.128H37.95V95.967h37.97z" fill="white"/>
+     <rect x="6" y="6" width="244" height="244" rx="28" fill="none" stroke="currentColor" stroke-width="12"/>
+     <circle cx="56.955" cy="57.261" r="22.008" fill="currentColor"/>
+     <path d="M218.123 218.127h-37.931v-59.403c0-14.165-.253-32.4-19.728-32.4-19.756 0-22.779 15.434-22.779 31.369v60.43h-37.93V95.967h36.413v16.694h.51a39.907 39.907 0 0 1 35.928-19.733c38.445 0 45.533 25.288 45.533 58.186l-.016 67.013ZM75.921 218.128H37.95V95.967h37.97z" fill="currentColor"/>
   </symbol>
 
   <!-- GitHub Icon -->
