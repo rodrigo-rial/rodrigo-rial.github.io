@@ -40,7 +40,7 @@ export default function ProjectModal({ project, onClose }) {
         </header>
 
         <div className="mb-7 overflow-hidden rounded-xl border border-white/10 bg-[#061B35]/70 p-2">
-          <ImageGallery images={project.images} alt={project.name} />
+          <ImageGallery images={project.images} alt={project.name} expanded />
         </div>
 
         <div className="space-y-5">
