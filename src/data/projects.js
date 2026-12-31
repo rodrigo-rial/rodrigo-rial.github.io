@@ -1,5 +1,24 @@
 export const projects = [
   {
+    id: 'sistemaAvicola',
+    name: 'Sistema de gestión para empresa avícola',
+    summary: 'Aplicación web para empresa avícola que permita gestionar clientes, pedidos, cobros y distribución. Análisis y diseño completos, en desarrollo.',
+    images: [
+        '/assets/img/projects/avicola/banner.webp',
+        '/assets/img/projects/avicola/DiagramaCU.webp',
+        '/assets/img/projects/avicola/PedidosCU.webp',
+        '/assets/img/projects/avicola/Requisitos.webp',
+    ],
+    problem: 'La empresa avícola de La Plata necesitaba centralizar la gestión de clientes pedidos, cobros y distribución, que hasta ahora se realizaba a través de planillas y cargas en las oficinas (doble trabajo). El sistema busca reunir esos procesos en una sola herramienta, desde el alta de cliente hasta la entrega de cada pedido.',
+    role: 'Fui responsable del relevamiento de necesidades con el representante de la empresa, de la definición del alcance y los objetivos del sistema, y de la documentación completa de análisis y diseño. El proyecto está en desarrollo, y esa documentación es la base para la etapa de construcción.',
+    analysis: [
+      'Especifiqué 19 requerimientos funcionales y no funcionales, y organicé el sistema en cuatro módulos: seguridad, gestión de pedidos, logística y distribución, y administración y catálogo.',
+      'Documenté 28 casos de uso con sus actores, incluyendo repartidores, vendedores, clientes y administrador.',
+      'Diseñé el diagrama de clases y el modelo de datos (13 entidades y sus relaciones) en Enterprise Architect.',
+      'Definí restricciones de negocio, por ejemplo que un pedido solo puede avanzar si el cliente está aprobado y que, si tiene cobro o visita asociada, debe estar aprobado.',
+    ],
+  },
+  {
     id: 'mitecnico',
     name: 'MiTecnico',
     summary: 'Plataforma que conecta clientes con técnicos verificados para reparaciones.',
@@ -15,8 +34,9 @@ export const projects = [
     stack: ['Python', 'Django REST', 'React', 'PostgreSQL', 'Docker', 'JWT'],
     problem: 'Encontrar un técnico confiable para una reparación suele depender del boca a boca. MiTécnico funciona como intermediario: el cliente publica una solicitud, los técnicos verificados de la especialidad y zona correspondiente envían propuestas, y el cliente elige una. La plataforma no participa del pago, que se acuerda por fuera.',
     role: 'Fui responsable del módulo de solicitudes, propuestas y trabajos, dentro de un equipo de cuatro integrantes. Desarrollé la API REST con Django REST Framework, los permisos por rol y el frontend en React con Tailwind CSS, con tests automatizados.',
-    analysis: ['Definí el flujo de una solicitud: publicada, con propuestas, aceptada y convertida en trabajo. Al aceptar una propuesta, las demás se rechazan.',
-    'Modelé los roles (cliente, técnico y soporte) con sus permisos, y documenté el proceso con casos de uso y diagramas de flujo.',
+    analysis: [
+      'Definí el flujo de una solicitud: publicada, con propuestas, aceptada y convertida en trabajo. Al aceptar una propuesta, las demás se rechazan.',
+      'Modelé los roles (cliente, técnico y soporte) con sus permisos, y documenté el proceso con casos de uso y diagramas de flujo.',
     ],
     repo: 'https://github.com/rodrigo-rial/Mi-Tecnico',
   },
@@ -39,10 +59,11 @@ export const projects = [
     stack: ['Python', 'Telegram API', 'AWS API Gateway', 'AWS Lambda', 'Groq LLM'],
     problem: 'En un paro cardíaco, cada minuto cuenta, y saber dónde está el desfibrilador más cercano puede marcar la diferencia. MediBot es un bot de Telegram que orienta con primeros auxilios básicos mientras llega ayuda profesional, y además busca el DEA verificado más cercano a la ubicación del usuario. No reemplaza a los servicios de emergencia.',
     role: 'En el capstone del Samsung Innovation Campus, con un equipo de tres integrantes, fui responsable de la capa de inteligencia del bot: la integración con la API de Groq para procesar texto, audio e imágenes, y el análisis de sentimientos  del mensaje. Para este último usé un modelo de Hugging Face cargado con la librería transformers, que se ejecuta en el servidor del bot y clasifica el tono sin depender de una API externa',
-    analysis:['Definí los tipos de entrada que el bot tiene que atender en una          emergencia: texto, audio e imagen. Para cada uno, el usuario describe la situación con el formato que le resulte más rápido, en lugar de tener que escribir.',
-    'Diseñé el flujo de procesamiento: cada mensaje pasa por el tipo de entrada correspondiente (transcripción de audio, análisis de imagen o procesamiento de texto) y después se envía a la API de Groq para generar la orientación inicial',
-    'Incorporé el análisis de sentimientos como una etapa adicional, que clasifica el tono del mensaje con un modelo de Hugging Face. La idea es que el bot pueda reconocer cuándo la situación parece más urgente y ajustar la respuesta.',
-    'Historia de usuario de referencia: "Como persona que presencia una emergencia, quiero describir lo que pasa por audio o foto, para recibir primeros auxilios básicos mientras llega ayuda profesional."',
+    analysis:[
+      'Definí los tipos de entrada que el bot tiene que atender en una          emergencia: texto, audio e imagen. Para cada uno, el usuario describe la situación con el formato que le resulte más rápido, en lugar de tener que escribir.',
+      'Diseñé el flujo de procesamiento: cada mensaje pasa por el tipo de entrada correspondiente (transcripción de audio, análisis de imagen o procesamiento de texto) y después se envía a la API de Groq para generar la orientación inicial',
+      'Incorporé el análisis de sentimientos como una etapa adicional, que clasifica el tono del mensaje con un modelo de Hugging Face. La idea es que el bot pueda reconocer cuándo la situación parece más urgente y ajustar la respuesta.',
+      'Historia de usuario de referencia: "Como persona que presencia una emergencia, quiero describir lo que pasa por audio o foto, para recibir primeros auxilios básicos mientras llega ayuda profesional."',
     ],
     repo: 'https://github.com/rodrigo-rial/MediBot-Capstone-Project',
   },

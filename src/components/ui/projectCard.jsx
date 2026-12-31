@@ -18,14 +18,16 @@ export default function ProjectCard({ project, onOpen, onGalleryOpen }) {
         >
           Ver más
         </button>
-        <a
-          href={project.repo}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-sm underline"
-        >
-          Ver código
-        </a>
+        {project.repo && (
+          <a
+            href={project.repo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm underline"
+          >
+            Ver código
+          </a>
+        )}
       </div>
     </article>
   )

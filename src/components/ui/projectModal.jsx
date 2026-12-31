@@ -68,31 +68,35 @@ export default function ProjectModal({ project, onClose }) {
             </section>
           )}
 
-          <section>
-            <h4 className="mb-3 text-sm font-semibold uppercase tracking-wider text-accent">Tecnologías</h4>
-            <ul className="flex flex-wrap gap-2">
-              {project.stack.map((item) => (
-                <li
-                  key={item}
-                  className="rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-sm text-white"
-                >
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </section>
+          {project.stack?.length > 0 && (
+            <section>
+              <h4 className="mb-3 text-sm font-semibold uppercase tracking-wider text-accent">Tecnologías</h4>
+              <ul className="flex flex-wrap gap-2">
+                {project.stack.map((item) => (
+                  <li
+                    key={item}
+                    className="rounded-full border border-accent/30 bg-accent/10 px-3 py-1 text-sm text-white"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
         </div>
 
-        <footer className="mt-7 border-t border-white/10 pt-5">
-          <a
-            href={project.repo}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg bg-[#0B5479] px-4 py-2.5 text-sm font-medium text-white transition hover:bg-[#0D668E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-          >
-            Ver código <span aria-hidden="true">↗</span>
-          </a>
-        </footer>
+        {project.repo && (
+          <footer className="mt-7 border-t border-white/10 pt-5">
+            <a
+              href={project.repo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-lg bg-[#0B5479] px-4 py-2.5 text-sm font-medium text-white transition hover:bg-[#0D668E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            >
+              Ver código <span aria-hidden="true">↗</span>
+            </a>
+          </footer>
+        )}
       </div>
     </dialog>
   )
